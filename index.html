@@ -1,0 +1,685 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>VANGALA SAITEJA | Software Developer Portfolio</title>
+  
+  <!-- SEO & Accessibility Meta Tags -->
+  <meta name="description" content="Professional portfolio of VANGALA SAITEJA, Computer Science graduate and Software Developer. Strong foundation in Java, Data Structures, SQL, and Web Technologies.">
+  <meta name="keywords" content="VANGALA SAITEJA, Software Developer, Java, JavaScript, Databases, Git, GitHub, Postman, DSA, OOPs, System Design, TrendifyMe, Driver Drowsiness Detection">
+  <meta name="author" content="VANGALA SAITEJA">
+  
+  <!-- OpenGraph Social Share Meta -->
+  <meta property="og:title" content="VANGALA SAITEJA | Software Developer Portfolio">
+  <meta property="og:description" content="Showcasing projects in Driver Drowsiness Detection System, Student Grievance Management System, and TrendifyMe.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://saiteja-vangala.dev">
+  
+  <!-- Google Fonts: Outfit (Display & Headings) and Inter (Sans Body) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
+  
+  <!-- Lucide Icons CDN -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+  
+  <!-- CSS Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Navigation Header -->
+  <header id="header">
+    <div class="container nav-container">
+      <a href="#home" class="logo">
+        SAITEJA<span class="logo-accent">.</span>V
+      </a>
+      
+      <nav class="nav-menu">
+        <ul class="nav-list">
+          <li><a href="#home" class="nav-link active">Home</a></li>
+          <li><a href="#skills" class="nav-link">Skills</a></li>
+          <li><a href="#projects" class="nav-link">Projects</a></li>
+          <li><a href="#certifications" class="nav-link">Certifications</a></li>
+          <li><a href="#education" class="nav-link">Education</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <!-- Print button styled as resume action -->
+        <button onclick="window.print()" class="btn btn-secondary btn-sm nav-resume-btn">
+          <i data-lucide="file-text"></i> Resume
+        </button>
+      </div>
+      <button class="mobile-toggle" aria-label="Toggle Navigation Menu">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile nav backdrop overlay -->
+  <div class="nav-overlay" id="nav-overlay"></div>
+
+  <!-- Main Content Areas -->
+  <main>
+
+    <!-- 1. Hero / Introduction -->
+    <section id="home" class="hero-section">
+      <div class="container hero-container grid-2">
+        <div class="hero-content">
+          <div class="badge-tag fade-in-up delay-1">
+            B.Tech CSE (AI &amp; ML) Graduate
+          </div>
+          <h1 class="hero-title fade-in-up delay-2">
+            VANGALA SAITEJA
+          </h1>
+          <h2 class="hero-subtitle fade-in-up delay-3">
+            Entry-Level Software Developer
+          </h2>
+          <p class="hero-intro fade-in-up delay-3">
+            Motivated and detail-oriented Computer Science graduate seeking an entry-level Software Developer position. Strong foundation in Java, Data Structures, SQL, and Web Technologies with hands-on project experience.
+          </p>
+          
+          <div class="hero-cta fade-in-up delay-4">
+            <button onclick="window.print()" class="btn btn-primary">
+              <i data-lucide="download"></i> Download Resume (PDF)
+            </button>
+            <a href="#contact" class="btn btn-secondary">
+              <i data-lucide="mail"></i> Let's Connect
+            </a>
+          </div>
+
+          <div class="hero-socials fade-in-up delay-4">
+            <a href="https://www.linkedin.com/in/saiteja-vangala/" target="_blank" rel="noopener" class="social-icon" aria-label="LinkedIn Profile">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect width="4" height="12" x="2" y="9"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+            </a>
+            <a href="https://github.com/Saiteja1509" target="_blank" rel="noopener" class="social-icon" aria-label="GitHub Profile">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"></path><path d="M9 18c-4.51 2-5-2-7-2"></path></svg>
+            </a>
+            <a href="mailto:saiteja1502003@gmail.com" class="social-icon" aria-label="Send Email">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"></rect><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path></svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-visual fade-in-up delay-2">
+          <div class="hero-avatar-wrapper">
+            <!-- Gold Orbit Background Rings -->
+            <svg viewBox="0 0 500 500" class="hero-bg-svg" aria-hidden="true">
+              <defs>
+                <linearGradient id="gold-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+                  <stop offset="0%" stop-color="#e0f2fe" />
+                  <stop offset="50%" stop-color="#38bdf8" />
+                  <stop offset="100%" stop-color="#0369a1" />
+                </linearGradient>
+                <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+                  <feGaussianBlur stdDeviation="6" result="blur" />
+                  <feComposite in="SourceGraphic" in2="blur" operator="over" />
+                </filter>
+              </defs>
+
+              <!-- Concentric Orbit Circles -->
+              <circle cx="250" cy="250" r="190" fill="none" stroke="rgba(255,255,255,0.01)" stroke-width="1.5" />
+              <circle cx="250" cy="250" r="150" fill="none" stroke="var(--color-gold-border)" stroke-width="1.2" stroke-dasharray="10 10" class="orbit-ring-ccw" />
+              <circle cx="250" cy="250" r="110" fill="none" stroke="url(#gold-grad)" stroke-width="1" stroke-opacity="0.35" stroke-dasharray="50 15" class="orbit-ring-cw" />
+
+              <!-- Outer Orbiting Nodes -->
+              <g class="orbit-nodes">
+                <circle cx="250" cy="60" r="5" fill="url(#gold-grad)" filter="url(#glow)" />
+                <circle cx="250" cy="440" r="5" fill="url(#gold-grad)" filter="url(#glow)" />
+                <circle cx="60" cy="250" r="3" fill="#f4f4f7" opacity="0.8" />
+                <circle cx="440" cy="250" r="3" fill="#f4f4f7" opacity="0.8" />
+              </g>
+            </svg>
+            
+            <!-- Circular Profile Picture -->
+            <div class="hero-profile-img-container">
+              <img src="profile.jpg" alt="VANGALA SAITEJA Profile Photo" class="hero-profile-img">
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. Technical Skills -->
+    <section id="skills" class="skills-section section-padding section-alt">
+      <div class="container">
+        <div class="section-header text-center reveal-on-scroll">
+          <h2 class="section-title">Technical Skills</h2>
+          <p class="section-subtitle">Core Expertise &amp; Tools</p>
+          <div class="section-divider"></div>
+        </div>
+
+        <div class="skills-grid stagger-grid">
+          <!-- Programming Languages -->
+          <div class="skill-card premium-card reveal-on-scroll">
+            <div class="skill-header">
+              <i data-lucide="terminal" class="skill-icon"></i>
+              <h3>Programming Languages</h3>
+            </div>
+            <div class="skill-tags">
+              <span class="tag">Java</span>
+              <span class="tag">JavaScript</span>
+            </div>
+          </div>
+
+          <!-- Web Technologies -->
+          <div class="skill-card premium-card reveal-on-scroll">
+            <div class="skill-header">
+              <i data-lucide="layout" class="skill-icon"></i>
+              <h3>Web Technologies</h3>
+            </div>
+            <div class="skill-tags">
+              <span class="tag">HTML</span>
+              <span class="tag">CSS</span>
+              <span class="tag">JavaScript</span>
+            </div>
+          </div>
+
+          <!-- Databases & Tools -->
+          <div class="skill-card premium-card reveal-on-scroll">
+            <div class="skill-header">
+              <i data-lucide="settings" class="skill-icon"></i>
+              <h3>Databases &amp; Tools</h3>
+            </div>
+            <div class="skill-tags">
+              <span class="tag">MySQL</span>
+              <span class="tag">Git</span>
+              <span class="tag">GitHub</span>
+              <span class="tag">Postman</span>
+            </div>
+          </div>
+
+          <!-- CS Core Concepts -->
+          <div class="skill-card premium-card reveal-on-scroll">
+            <div class="skill-header">
+              <i data-lucide="database" class="skill-icon"></i>
+              <h3>Core CS</h3>
+            </div>
+            <div class="skill-tags">
+              <span class="tag">DSA</span>
+              <span class="tag">OOPs</span>
+              <span class="tag">System Design</span>
+            </div>
+          </div>
+
+          <!-- Strengths -->
+          <div class="skill-card premium-card reveal-on-scroll">
+            <div class="skill-header">
+              <i data-lucide="award" class="skill-icon"></i>
+              <h3>Strengths</h3>
+            </div>
+            <div class="skill-tags">
+              <span class="tag">solved 100+ leetcode problems</span>
+              <span class="tag">Problem Solving</span>
+              <span class="tag">Team Collaboration</span>
+              <span class="tag">Quick Learning Ability</span>
+              <span class="tag">Communication Skills</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Selected Projects -->
+    <section id="projects" class="projects-section section-padding">
+      <div class="container">
+        <div class="section-header text-center reveal-on-scroll">
+          <h2 class="section-title">Selected Projects</h2>
+          <p class="section-subtitle">Academic implementations</p>
+          <div class="section-divider"></div>
+        </div>
+
+        <div class="projects-grid stagger-grid">
+          <!-- Project 1: Drowsiness Detection -->
+          <div class="project-card premium-card reveal-on-scroll">
+            <div class="project-details">
+              <span class="project-tag">AI &amp; ML</span>
+              <h3 class="project-title">Driver Drowsiness Detection System</h3>
+              <p class="project-desc">
+                Built a real-time drowsiness detection system using Python and OpenCV, implementing the Eye Aspect Ratio (EAR) algorithm to trigger alarm alerts when closed eyes are tracked.
+              </p>
+              <div class="project-tech">
+                <span>Python</span>
+                <span>OpenCV</span>
+                <span>EAR Algorithm</span>
+                <span>Computer Vision</span>
+              </div>
+              <div class="project-links">
+                <button class="btn btn-secondary btn-sm btn-modal-trigger" data-project-id="drowsiness-detection">
+                  <i data-lucide="eye"></i> Details
+                </button>
+                <a href="https://github.com/Saiteja1509" target="_blank" rel="noopener" class="project-link-icon" aria-label="GitHub Repository">
+                  <i data-lucide="github"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 2: Student Grievance -->
+          <div class="project-card premium-card reveal-on-scroll">
+            <div class="project-details">
+              <span class="project-tag">Java &amp; OOPs</span>
+              <h3 class="project-title">Student Grievance Management System</h3>
+              <p class="project-desc">
+                Developed a Java-based application to manage student complaints. Implemented separate Admin and Student modules, utilizing OOP principles and file handling for data management.
+              </p>
+              <div class="project-tech">
+                <span>Java</span>
+                <span>OOPs</span>
+                <span>File Handling</span>
+                <span>Data Management</span>
+              </div>
+              <div class="project-links">
+                <button class="btn btn-secondary btn-sm btn-modal-trigger" data-project-id="grievance-system">
+                  <i data-lucide="eye"></i> Details
+                </button>
+                <a href="https://github.com/Saiteja1509" target="_blank" rel="noopener" class="project-link-icon" aria-label="GitHub Repository">
+                  <i data-lucide="github"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 3: TrendifyMe -->
+          <div class="project-card premium-card reveal-on-scroll">
+            <div class="project-details">
+              <span class="project-tag">AI &amp; Web</span>
+              <h3 class="project-title">TrendifyMe – Fashion Recommender</h3>
+              <p class="project-desc">
+                Developed a web-based fashion recommendation platform that provides personalized outfit suggestions. Implemented a Botpress chatbot to collect user inputs and deliver recommendations.
+              </p>
+              <div class="project-tech">
+                <span>HTML5</span>
+                <span>CSS3</span>
+                <span>JavaScript</span>
+                <span>Botpress</span>
+                <span>AI Chatbot</span>
+              </div>
+              <div class="project-links">
+                <button class="btn btn-secondary btn-sm btn-modal-trigger" data-project-id="trendifyme">
+                  <i data-lucide="eye"></i> Details
+                </button>
+                <a href="https://github.com/Saiteja1509" target="_blank" rel="noopener" class="project-link-icon" aria-label="GitHub Repository">
+                  <i data-lucide="github"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Certifications -->
+    <section id="certifications" class="certifications-section section-padding section-alt reveal-on-scroll">
+      <div class="container">
+        <div class="section-header text-center reveal-on-scroll">
+          <h2 class="section-title">Certifications</h2>
+          <p class="section-subtitle">Credentials &amp; Certifications</p>
+          <div class="section-divider"></div>
+        </div>
+
+        <div class="cert-grid stagger-grid">
+          <!-- Cert 1 -->
+          <div class="skill-card premium-card reveal-on-scroll">
+            <div class="skill-header">
+              <i data-lucide="award" class="skill-icon"></i>
+              <h3>AWS Academy Cloud Foundations</h3>
+            </div>
+            <p class="project-desc" style="margin-top: 8px; font-size: 0.88rem;">
+              Covers fundamental cloud concepts, security, architecture, pricing models, and AWS services ecosystem.
+            </p>
+          </div>
+          
+          <!-- Cert 2 -->
+          <div class="skill-card premium-card reveal-on-scroll">
+            <div class="skill-header">
+              <i data-lucide="award" class="skill-icon"></i>
+              <h3>Java Full Stack</h3>
+            </div>
+            <p class="project-desc" style="margin-top: 8px; font-size: 0.88rem;">
+              Covers core Java backend development, OOP principles, relational databases, connectivity frameworks, and front-end setups.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Academic Journey -->
+    <section id="education" class="education-section section-padding reveal-on-scroll">
+      <div class="container">
+        <div class="section-header text-center reveal-on-scroll">
+          <h2 class="section-title">Academic Journey</h2>
+          <p class="section-subtitle">Education &amp; Chronology</p>
+          <div class="section-divider"></div>
+        </div>
+
+        <div class="timeline-container">
+          <!-- Timeline Item 1: B.Tech -->
+          <div class="timeline-item reveal-on-scroll">
+            <div class="timeline-marker"></div>
+            <div class="timeline-content premium-card">
+              <span class="timeline-date">2021 – 2025</span>
+              <h3 class="timeline-title">BTech in Computer Science &amp; Engineering (AI &amp; ML)</h3>
+              <h4 class="timeline-institution">Malla Reddy College of Engineering and Technology</h4>
+            </div>
+          </div>
+
+          <!-- Timeline Item 2: Intermediate -->
+          <div class="timeline-item reveal-on-scroll">
+            <div class="timeline-marker"></div>
+            <div class="timeline-content premium-card">
+              <span class="timeline-date">2019 – 2021</span>
+              <h3 class="timeline-title">Intermediate</h3>
+              <h4 class="timeline-institution">Sai Shivani Junior College</h4>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Printable Resume CV Block (Hidden on Screen) -->
+    <div id="resume-print-template">
+      <div class="resume-header">
+        <h1>VANGALA SAITEJA</h1>
+        <div class="resume-meta">
+          <span>+91 7330801766 &middot; Hyderabad, Telangana, India</span>
+          <br>
+          <span>saiteja1502003@gmail.com</span> &middot; 
+          <a href="https://github.com/Saiteja1509" target="_blank" rel="noopener">Github</a> &middot; 
+          <a href="https://saiteja-vangala.dev" target="_blank" rel="noopener">Portfolio</a> &middot; 
+          <a href="https://www.linkedin.com/in/saiteja-vangala/" target="_blank" rel="noopener">LinkedIn</a>
+        </div>
+      </div>
+      
+      <div class="resume-section">
+        <h2>Summary</h2>
+        <p>
+          Motivated and detail-oriented Computer Science graduate seeking an entry-level Software Developer position. Strong foundation in Java, Data Structures, SQL, and Web Technologies with hands-on project experience.
+        </p>
+      </div>
+
+      <div class="resume-section">
+        <h2>Education</h2>
+        <div class="resume-entry">
+          <div class="entry-header">
+            <strong>Malla Reddy College of Engineering and Technology</strong>
+            <span>2021 – 2025</span>
+          </div>
+          <p>BTech in Computer Science &amp; Engineering (AI &amp; ML)</p>
+        </div>
+        <div class="resume-entry">
+          <div class="entry-header">
+            <strong>Sai Shivani Junior College</strong>
+            <span>2019 – 2021</span>
+          </div>
+          <p>Intermediate</p>
+        </div>
+      </div>
+
+      <div class="resume-section">
+        <h2>Skills</h2>
+        <ul>
+          <li><strong>Programming Languages:</strong> Java, JavaScript</li>
+          <li><strong>Web Technologies:</strong> HTML, CSS, JavaScript</li>
+          <li><strong>Databases &amp; Tools:</strong> MySQL, Git, GitHub, Postman</li>
+          <li><strong>Core CS:</strong> DSA, OOPs, System Design</li>
+        </ul>
+      </div>
+
+      <div class="resume-section">
+        <h2>Projects</h2>
+        <div class="resume-entry">
+          <div class="entry-header">
+            <strong>Driver Drowsiness Detection System</strong>
+          </div>
+          <ul>
+            <li>Built a real-time drowsiness detection system using Python and OpenCV.</li>
+            <li>Implemented Eye Aspect Ratio (EAR) algorithm.</li>
+            <li>Triggered alarm alerts when drowsiness was detected.</li>
+          </ul>
+        </div>
+        <div class="resume-entry">
+          <div class="entry-header">
+            <strong>Student Grievance Management System</strong>
+          </div>
+          <ul>
+            <li>Developed a Java-based application to manage student complaints.</li>
+            <li>Implemented Admin and Student modules.</li>
+            <li>Used OOP principles and file handling for data management.</li>
+          </ul>
+        </div>
+        <div class="resume-entry">
+          <div class="entry-header">
+            <strong>TrendifyMe – Fashion Recommender System</strong>
+          </div>
+          <ul>
+            <li>Developed a web-based fashion recommendation platform that provides personalized outfit suggestions based on user preferences and event requirements.</li>
+            <li>Implemented a conversational AI chatbot using Botpress to collect user inputs and deliver styling recommendations.</li>
+            <li>Designed and developed responsive front-end interfaces using HTML, CSS, and JavaScript.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="resume-section">
+        <h2>Certifications</h2>
+        <ul>
+          <li>AWS Academy Cloud Foundations</li>
+          <li>Java Full Stack</li>
+        </ul>
+      </div>
+
+      <div class="resume-section">
+        <h2>Strengths</h2>
+        <ul>
+          <li>solved 100+ leetcode problems</li>
+          <li>Problem Solving</li>
+          <li>Team Collaboration</li>
+          <li>Quick Learning Ability</li>
+          <li>Communication Skills</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- 6. Get In Touch / Contact -->
+    <section id="contact" class="contact-section section-padding section-alt reveal-on-scroll">
+      <div class="container">
+        <div class="section-header text-center reveal-on-scroll">
+          <h2 class="section-title">Get In Touch</h2>
+          <p class="section-subtitle">Opportunities &amp; Networking</p>
+          <div class="section-divider"></div>
+        </div>
+
+        <div class="grid-2 reveal-on-scroll">
+          <!-- Left: Contact Details -->
+          <div class="contact-details-panel">
+            <h3 class="contact-panel-title">Contact Credentials</h3>
+            <p class="contact-panel-desc">
+              I am open to software developer, backend engineer, and frontend developer roles in Hyderabad or remote. Feel free to copy my credentials or send a message.
+            </p>
+            
+            <div class="contact-info-list">
+              <!-- Email Item -->
+              <div class="contact-info-item">
+                <div class="contact-info-icon">
+                  <i data-lucide="mail"></i>
+                </div>
+                <div class="contact-info-text">
+                  <span class="info-label">Email</span>
+                  <a href="mailto:saiteja1502003@gmail.com" class="info-value">saiteja1502003@gmail.com</a>
+                </div>
+                <button class="btn-copy" data-copy="saiteja1502003@gmail.com" aria-label="Copy Email to Clipboard">
+                  <i data-lucide="copy"></i>
+                </button>
+              </div>
+
+              <!-- Phone Item -->
+              <div class="contact-info-item">
+                <div class="contact-info-icon">
+                  <i data-lucide="phone"></i>
+                </div>
+                <div class="contact-info-text">
+                  <span class="info-label">Mobile</span>
+                  <a href="tel:+917330801766" class="info-value">+91-7330801766</a>
+                </div>
+                <button class="btn-copy" data-copy="+917330801766" aria-label="Copy Mobile to Clipboard">
+                  <i data-lucide="copy"></i>
+                </button>
+              </div>
+
+              <!-- Location Item -->
+              <div class="contact-info-item">
+                <div class="contact-info-icon">
+                  <i data-lucide="map-pin"></i>
+                </div>
+                <div class="contact-info-text">
+                  <span class="info-label">Location</span>
+                  <span class="info-value">Hyderabad, Telangana, India</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="social-connect-block">
+              <h4>Social Coordinates</h4>
+              <div class="social-links-grid">
+                <a href="https://www.linkedin.com/in/saiteja-vangala/" target="_blank" rel="noopener" class="btn btn-secondary btn-sm">
+                  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin-right: 4px;"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect width="4" height="12" x="2" y="9"></rect><circle cx="4" cy="4" r="2"></circle></svg> LinkedIn
+                </a>
+                <a href="https://github.com/Saiteja1509" target="_blank" rel="noopener" class="btn btn-secondary btn-sm">
+                  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin-right: 4px;"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"></path><path d="M9 18c-4.51 2-5-2-7-2"></path></svg> GitHub
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right: Contact Form -->
+          <div class="contact-form-panel premium-card">
+            <form id="contact-form" novalidate>
+              <div class="form-group-row grid-2-col">
+                <div class="form-group">
+                  <label for="form-name">Name <span class="required">*</span></label>
+                  <div class="input-wrapper">
+                    <i data-lucide="user" class="input-icon"></i>
+                    <input type="text" id="form-name" placeholder="John Doe" required>
+                  </div>
+                  <span class="error-msg">Name is required</span>
+                </div>
+                <div class="form-group">
+                  <label for="form-email">Email <span class="required">*</span></label>
+                  <div class="input-wrapper">
+                    <i data-lucide="mail" class="input-icon"></i>
+                    <input type="email" id="form-email" placeholder="john@example.com" required>
+                  </div>
+                  <span class="error-msg">Enter a valid email</span>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="form-subject">Subject <span class="required">*</span></label>
+                <div class="input-wrapper">
+                  <i data-lucide="info" class="input-icon"></i>
+                  <input type="text" id="form-subject" placeholder="Opportunities / Feedback" required>
+                </div>
+                <span class="error-msg">Subject is required</span>
+              </div>
+
+              <div class="form-group">
+                <label for="form-message">Message <span class="required">*</span></label>
+                <div class="input-wrapper">
+                  <textarea id="form-message" rows="4" placeholder="Your message details..." required></textarea>
+                </div>
+                <span class="error-msg">Message cannot be empty</span>
+              </div>
+
+              <button type="submit" class="btn btn-primary btn-block" id="form-submit-btn">
+                <span class="btn-text"><i data-lucide="send"></i> Send Message</span>
+                <span class="btn-spinner spinner-hidden"></span>
+              </button>
+            </form>
+
+            <!-- Success Overlay Panel -->
+            <div class="success-overlay" id="form-success-overlay">
+              <div class="success-card">
+                <div class="success-icon-wrapper">
+                  <i data-lucide="check-circle-2"></i>
+                </div>
+                <h3>Message Transmitted!</h3>
+                <p>Thank you. VANGALA SAITEJA will respond to your message shortly.</p>
+                <button class="btn btn-secondary btn-sm" id="btn-success-close">Close</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-about">
+        <span class="logo">
+          VANGALA<span class="logo-accent">.</span>S
+        </span>
+        <p class="footer-desc">
+          Specializing in Java development, databases, and AI-enabled recommender platforms.
+        </p>
+      </div>
+
+      <div class="footer-links">
+        <h4>Sitemap</h4>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#certifications">Certifications</a></li>
+          <li><a href="#education">Education</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-cta">
+        <h4>Contact</h4>
+        <p>Hyderabad, India</p>
+        <a href="mailto:saiteja1502003@gmail.com" class="footer-email-link">saiteja1502003@gmail.com</a>
+        <div class="footer-socials">
+          <a href="https://www.linkedin.com/in/saiteja-vangala/" target="_blank" rel="noopener" aria-label="LinkedIn Profile">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect width="4" height="12" x="2" y="9"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+          </a>
+          <a href="https://github.com/Saiteja1509" target="_blank" rel="noopener" aria-label="GitHub Profile">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"></path><path d="M9 18c-4.51 2-5-2-7-2"></path></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container footer-bottom-flex">
+        <p class="copyright">&copy; 2026 VANGALA SAITEJA. All Rights Reserved.</p>
+        <a href="#home" class="btn-back-to-top" aria-label="Back to Top">
+          Back to Top <i data-lucide="arrow-up"></i>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Project Details Modal Popup Overlay -->
+  <div id="project-modal" class="modal-overlay">
+    <div class="modal-card premium-card">
+      <button class="modal-close" id="btn-modal-close" aria-label="Close Project Details Popup">
+        <i data-lucide="x"></i>
+      </button>
+      <div class="modal-body" id="project-modal-body">
+        <!-- Injected Dynamically by JavaScript -->
+      </div>
+    </div>
+  </div>
+
+  <!-- JavaScript Script Orchestration -->
+  <script src="script.js"></script>
+</body>
+</html>
