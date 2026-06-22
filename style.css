@@ -641,6 +641,7 @@ p {
   line-height: 1.55;
   margin-bottom: 20px;
   flex-grow: 1;
+  text-align: justify;
 }
 
 .project-tech {
